@@ -3,9 +3,10 @@
 Welcome to the merger wiki!
 
 ### Feature/Update Wish List
-  * Use the thread pool for all the threads spawned, including the subsequent iterations over the input folders
   * Make the processing of the Ecal and DQM streams independent from the rest.  There is a number of options:
     * Factor out transfers to the NFS areas at P5 to the transfer hook
+  * Add support for monitoring of the total number of threads spawned
+  * Use the thread pool for all the threads spawned, including the subsequent iterations over the input folders
   * Improve the latency of the merger after the start up. Possible solutions:
     * Only look at a configurable subset of runs
     * Ignore folders with runs that are complete, e.g. by checking for the presence of EoR 
