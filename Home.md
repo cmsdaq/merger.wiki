@@ -1,0 +1,17 @@
+# Merger Wiki
+
+Welcome to the merger wiki!
+
+### Feature/Update Wish List
+  * Use the thread pool for all the threads spawned, including the subsequent iterations over the input folders
+  * Make the processing of the Ecal and DQM streams independent from the rest.  There is a number of options:
+    * Factor out transfers to the NFS areas at P5 to the transfer hook
+  * Improve the latency of the merger after the start up. Possible solutions:
+    * Only look at a configurable subset of runs
+    * Ignore folders with runs that are complete, e.g. by checking for the presence of EoR 
+    * Automate cleaning up of closed runs
+  * Add support for treating and/or logging theorized Lustre issues/hiccups
+    * Measure the time the required by the various Lustre I/O operations. Log them if they take too long.
+    * Spawn threads doing the Lustre I/O, time them, log them, and kill them if they take too long.
+  * Remove duplicated time stamps from the logs
+  * Factor out the parsing of JSON filenames and files into a separate module
