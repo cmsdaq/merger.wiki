@@ -3,7 +3,7 @@
 Welcome to the merger wiki!
 
 ### Feature/Update Wish List
-  * Make the processing of the Ecal and DQM streams independent from the rest.  There is a number of options:
+  * Make the processing of the Ecal and DQM streams independent from the rest.  There is a number of options including:
     * Factor out transfers to the NFS areas at P5 to the transfer hook
   * Add support for monitoring of the total number of threads spawned
   * Use the thread pool for all the threads spawned, including the subsequent iterations over the input folders
