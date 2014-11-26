@@ -28,3 +28,4 @@ don't release the lock:
   * Set up a centralized logging servier
   * pip-ify
   * Use messages instead of files to notify the transfer hook about new work
+  * Try to use Lustre Changelogs instead of polling to discover files on Lustre
